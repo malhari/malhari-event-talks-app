@@ -1,0 +1,44 @@
+[
+  {
+    "title": "The Future of JavaScript",
+    "speakers": ["John Doe"],
+    "category": ["JavaScript", "Web Development"],
+    "duration": 60,
+    "description": "A deep dive into the latest features and future of JavaScript."
+  },
+  {
+    "title": "Building Scalable APIs with Node.js",
+    "speakers": ["Jane Smith"],
+    "category": ["Node.js", "API", "Backend"],
+    "duration": 60,
+    "description": "Learn how to build robust and scalable APIs using Node.js and best practices."
+  },
+  {
+    "title": "State Management in Modern Web Apps",
+    "speakers": ["Peter Jones", "Mary Williams"],
+    "category": ["Frontend", "State Management"],
+    "duration": 60,
+    "description": "A comparative look at different state management libraries like Redux, MobX, and Zustand."
+  },
+  {
+    "title": "The Rise of Serverless",
+    "speakers": ["David Miller"],
+    "category": ["Serverless", "Cloud", "Architecture"],
+    "duration": 60,
+    "description": "An introduction to serverless computing and its benefits for developers."
+  },
+  {
+    "title": "Frontend Testing Strategies",
+    "speakers": ["Susan Black"],
+    "category": ["Frontend", "Testing"],
+    "duration": 60,
+    "description": "Learn about different testing strategies for your frontend applications, including unit, integration, and end-to-end testing."
+  },
+  {
+    "title": "Web Performance Optimization",
+    "speakers": ["Robert Brown"],
+    "category": ["Web Performance", "Frontend"],
+    "duration": 60,
+    "description": "Tips and tricks to make your websites faster and more responsive."
+  }
+]
